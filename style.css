@@ -1,0 +1,33 @@
+.header{
+    background-color: #FAFAFA;
+    border-radius: 20%;
+}
+
+.h1bold{
+    font-size: 400%;
+}
+
+.buttonstyle{
+background-color: black;
+color: white;
+ border-radius:7% ;
+}
+
+.buttonradius{
+    border-radius:20% ;
+}
+
+.maindiv{
+    display: flex;
+    gap:2rem;
+}
+
+.colorfull{
+    background-color: linear-gradient(90deg, #C1DEE8 0%, #FBD9B9 100%);
+
+}
+
+.lasthero{
+    background-color:#FBD9B9;
+;
+}
